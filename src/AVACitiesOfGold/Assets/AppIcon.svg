@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACitiesOfGold's icon: a golden stepped temple on a green shore under a low sun, and a three-masted sailing
+       ship on the sea in front, come to find it. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f08a3c"/>
+      <stop offset="1" stop-color="#ffd27a"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f6fa8"/>
+      <stop offset="1" stop-color="#0b2e5a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffe27a"/>
+      <stop offset="1" stop-color="#d89a1c"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="8" y="8" width="240" height="240" fill="url(#sky)"/>
+    <circle cx="74" cy="70" r="26" fill="#fff6d6"/>
+    <!-- the shore and the temple -->
+    <path d="M96 150 Q140 128 252 136 V160 H96 Z" fill="#2f8a3a" stroke="#123018" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="url(#gold)" stroke="#5a3a08" stroke-width="4" stroke-linejoin="round">
+      <rect x="130" y="122" width="96" height="20"/>
+      <rect x="142" y="102" width="72" height="20"/>
+      <rect x="154" y="82" width="48" height="20"/>
+      <rect x="166" y="60" width="24" height="22"/>
+    </g>
+    <path d="M178 142 V122 M178 102 V82" stroke="#5a3a08" stroke-width="4"/>
+    <path d="M170 60 L178 46 L186 60" fill="#fff6d6" stroke="#5a3a08" stroke-width="3" stroke-linejoin="round"/>
+    <!-- the sea -->
+    <rect x="0" y="156" width="256" height="100" fill="url(#sea)"/>
+    <path d="M150 200 Q162 194 174 200 M196 224 Q208 218 220 224 M30 228 Q42 222 54 228" fill="none" stroke="#7fc0ee" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- the ship -->
+  <g stroke="#2a1606" stroke-width="4" stroke-linejoin="round">
+    <path d="M30 186 H134 L122 214 H44 Z" fill="#8a4a1e"/>
+    <path d="M58 186 V86 M86 186 V72 M114 186 V100" fill="none"/>
+    <path d="M44 100 Q58 124 44 150 H72 Q84 124 72 100 Z" fill="#fff8ea"/>
+    <path d="M72 86 Q88 116 72 166 H102 Q112 116 102 86 Z" fill="#fff8ea"/>
+    <path d="M102 112 Q114 136 102 170 H126 Q134 136 126 112 Z" fill="#fff8ea"/>
+  </g>
+  <path d="M86 72 L108 78 L86 84 Z" fill="#c8302a" stroke="#2a1606" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M80 112 V140 M66 124 H94" stroke="#c8302a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#5a3a08" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
